@@ -4,4 +4,4 @@ for the english version please [Click me !](https://github.com/BASSINOT/GED/wiki
 
 Bienvenue sur le wiki de GED!
 
-Pour la version Française de ce wiki  
+Pour la version Française de ce wiki  [Cliquez ici](https://github.com/BASSINOT/GED/wiki/%5Bfr%5DGestion-%C3%A9lectronique-de-documents-open-sources)
